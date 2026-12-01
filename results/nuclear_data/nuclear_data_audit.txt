@@ -1,0 +1,176 @@
+=================================================================
+OPENMC NUCLEAR-DATA AUDIT
+=================================================================
+
+1. CROSS-SECTION LIBRARY
+XML: <LOCAL_DATA_PATH>
+Exists: True
+
+2. MATERIALS USED IN THE OECD MODEL
+
+Material: OECD reference UO2 fuel
+Temperature: 300.0 K
+  U234: 9.0460314e-05 (ao)
+  U235: 0.01013273 (ao)
+  U238: 0.32307255 (ao)
+  O16: 0.66670426 (ao)
+
+Material: OECD reference air gap
+Temperature: 300.0 K
+  N14: 0.8 (ao)
+  O16: 0.2 (ao)
+
+Material: OECD reference Zircaloy-4
+Temperature: 300.0 K
+  Zr90: 0.51179365 (ao)
+  Zr91: 0.11160981 (ao)
+  Zr92: 0.17059788 (ao)
+  Zr94: 0.17288579 (ao)
+  Zr96: 0.027852716 (ao)
+  Fe54: 0.0002034373 (ao)
+  Fe56: 0.0031935305 (ao)
+  Fe57: 7.3752547e-05 (ao)
+  Fe58: 9.81511e-06 (ao)
+  Cr50: 7.7324358e-05 (ao)
+  Cr52: 0.0014911233 (ao)
+  Cr53: 0.00016908141 (ao)
+  Cr54: 4.2087942e-05 (ao)
+
+Material: OECD reference light water
+Temperature: 300.0 K
+  H1: 0.66666667 (ao)
+  O16: 0.33333333 (ao)
+
+3. LIBRARY DATA AVAILABILITY
+
+U234
+  File: neutron/U234.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+U235
+  File: neutron/U235.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+U238
+  File: neutron/U238.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+O16
+  File: neutron/O16.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+N14
+  File: neutron/N14.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+O16
+  File: neutron/O16.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Zr90
+  File: neutron/Zr90.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Zr91
+  File: neutron/Zr91.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Zr92
+  File: neutron/Zr92.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Zr94
+  File: neutron/Zr94.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Zr96
+  File: neutron/Zr96.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Fe54
+  File: neutron/Fe54.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Fe56
+  File: neutron/Fe56.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Fe57
+  File: neutron/Fe57.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Fe58
+  File: neutron/Fe58.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Cr50
+  File: neutron/Cr50.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Cr52
+  File: neutron/Cr52.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Cr53
+  File: neutron/Cr53.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+Cr54
+  File: neutron/Cr54.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+H1
+  File: neutron/H1.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+O16
+  File: neutron/O16.h5
+  Exists: False
+  Type: neutron
+  Version: None
+
+4. ZR-96 SPECIFIC CHECK
+Zr96 file: neutron/Zr96.h5
+Exists: False
+
+AUDIT FINISHED

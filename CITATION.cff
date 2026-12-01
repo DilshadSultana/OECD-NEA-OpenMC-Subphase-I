@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "OpenMC Calculations for OECD/NEA Small-Sample Reactivity Experiments — Sub-phase I"
+type: software
+version: 1.0.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Sultana"
+    given-names: "Dilshad"
+abstract: >-
+  OpenMC pin-cell calculations for 28 Sub-phase I cases (I.0–I.27), including a reference case,
+  25 single burn-up-credit nuclide perturbations, a B-10 calibration case and a combined case.
+  The repository provides existing statepoints, model inputs, analysis scripts, derived data,
+  figures and a data-integrity audit. Results are calculated values; experimental validation
+  and independent benchmark validation are not claimed.
+keywords:
+  - OpenMC
+  - Monte Carlo neutron transport
+  - burnup credit
+  - reactivity
+  - ENDF/B-VIII.0
+references:
+  - type: article
+    authors:
+      - family-names: "Romano"
+        given-names: "Paul K."
+      - family-names: "Horelik"
+        given-names: "Nicholas E."
+      - family-names: "Herman"
+        given-names: "Bryan R."
+      - family-names: "Nelson"
+        given-names: "Adam G."
+      - family-names: "Forget"
+        given-names: "Benoit"
+      - family-names: "Smith"
+        given-names: "Kord"
+    title: "OpenMC: A state-of-the-art Monte Carlo code for research and development"
+    journal: "Annals of Nuclear Energy"
+    volume: "82"
+    start: 90
+    end: 97
+    year: 2015

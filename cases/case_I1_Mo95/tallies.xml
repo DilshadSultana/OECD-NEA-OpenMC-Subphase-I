@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tallies>
+  <filter id="1" type="particle">
+    <bins>neutron</bins>
+  </filter>
+  <filter id="3" type="material">
+    <bins>1</bins>
+  </filter>
+  <tally id="1" name="total_neutron_flux">
+    <filters>1</filters>
+    <scores>flux</scores>
+  </tally>
+  <tally id="2" name="U235_reaction_rates">
+    <filters>1 3</filters>
+    <nuclides>U235</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="3" name="U238_reaction_rates">
+    <filters>1 3</filters>
+    <nuclides>U238</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="4" name="O16_reaction_rates">
+    <filters>1 3</filters>
+    <nuclides>O16</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="5" name="Mo95_reaction_rates">
+    <filters>1 3</filters>
+    <nuclides>Mo95</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+</tallies>

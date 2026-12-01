@@ -1,0 +1,14 @@
+# Python packages needed for the ANALYSIS / VERIFICATION / PLOTTING scripts.
+# Release verification environment: NumPy 2.3.5, pandas 2.2.3, h5py 3.15.1, Matplotlib 3.10.8 (Python 3).
+# The minimum versions below are compatibility floors, not a separately tested matrix.
+numpy>=1.24
+pandas>=2.0
+h5py>=3.8
+matplotlib>=3.7
+
+# NOT installable from PyPI (pip found no distribution in the test environment):
+#   openmc  -- needed ONLY to re-run simulations (scripts/run_subphase_I_cases.py,
+#              scripts/models/*, cases/*/oecd_case_*.py, scripts/nuclear_data/*).
+#              The original statepoints record OpenMC 0.16.0. Install e.g. with
+#              conda:  conda install -c conda-forge openmc
+#              (see README, "Software and environment requirements").

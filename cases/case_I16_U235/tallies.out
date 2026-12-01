@@ -1,0 +1,28 @@
+ ==================>     TALLY 1: TOTAL_NEUTRON_FLUX     <==================
+
+ Total Material
+   Flux                                 44.5704 +/- 0.0240896
+ ==================>     TALLY 2: REACTION_RATES_O16     <==================
+
+ O16
+   Absorption Rate                      0.00428661 +/- 2.09168e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      5.29339 +/- 0.00291813
+ =================>     TALLY 3: REACTION_RATES_U234     <==================
+
+ U234
+   Absorption Rate                      0.00330305 +/- 9.76975e-06
+   Nu-Fission Rate                      9.45344e-05 +/- 1.03816e-07
+   Scattering Rate                      0.00130141 +/- 1.55436e-06
+ =================>     TALLY 4: REACTION_RATES_U235     <==================
+
+ U235
+   Absorption Rate                      0.430865 +/- 0.00051284
+   Nu-Fission Rate                      0.881845 +/- 0.00106334
+   Scattering Rate                      0.028072 +/- 1.70121e-05
+ =================>     TALLY 5: REACTION_RATES_U238     <==================
+
+ U238
+   Absorption Rate                      0.407448 +/- 0.000361492
+   Nu-Fission Rate                      0.0731186 +/- 0.000118467
+   Scattering Rate                      3.2016 +/- 0.00174949

@@ -1,0 +1,23 @@
+OECD/NEA SUB-PHASE I - CASE I.1
+Mo-95 addition
+
+OpenMC version: 0.16.0
+Mo-95 density: 5.300000000e-05 atom/b-cm
+Case I.0 k: 1.387190 +/- 0.000770
+Case I.1 k: 1.383118 +/- 0.000788
+Reactivity change: 212.229140 +/- 57.420653 pcm
+
+REACTION-RATE TALLIES
+total_neutron_flux | flux: 3.626811685e+01 +/- 1.549828564e-02
+U235_reaction_rates | absorption: 6.514143388e-01 +/- 7.533627615e-04
+U235_reaction_rates | nu-fission: 1.310690998e+00 +/- 1.550243078e-03
+U235_reaction_rates | scatter: 8.104432649e-02 +/- 3.754410015e-05
+U238_reaction_rates | absorption: 2.725386049e-01 +/- 3.391534905e-04
+U238_reaction_rates | nu-fission: 7.264822123e-02 +/- 1.037985747e-04
+U238_reaction_rates | scatter: 2.631544498e+00 +/- 1.224060813e-03
+O16_reaction_rates | absorption: 1.973635887e-03 +/- 8.148134575e-06
+O16_reaction_rates | nu-fission: 0.000000000e+00 +/- 0.000000000e+00
+O16_reaction_rates | scatter: 1.883203043e+00 +/- 9.083516251e-04
+Mo95_reaction_rates | absorption: 2.555116462e-03 +/- 1.403802037e-05
+Mo95_reaction_rates | nu-fission: 0.000000000e+00 +/- 0.000000000e+00
+Mo95_reaction_rates | scatter: 6.658293863e-03 +/- 2.232578144e-05

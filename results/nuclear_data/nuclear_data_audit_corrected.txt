@@ -1,0 +1,334 @@
+======================================================================
+CORRECTED OPENMC NUCLEAR-DATA AUDIT
+======================================================================
+
+1. CROSS-SECTION LIBRARY
+XML: <LOCAL_DATA_PATH>
+XML exists: True
+XML directory: <LOCAL_DATA_PATH>
+
+2. MATERIALS USED IN THE OECD MODEL
+
+Material: OECD reference UO2 fuel
+Temperature: 300.0 K
+  U234: 9.04603138e-05 (ao)
+  U235: 0.01013273 (ao)
+  U238: 0.323072549 (ao)
+  O16: 0.666704261 (ao)
+
+Material: OECD reference air gap
+Temperature: 300.0 K
+  N14: 0.8 (ao)
+  O16: 0.2 (ao)
+
+Material: OECD reference Zircaloy-4
+Temperature: 300.0 K
+  Zr90: 0.511793652 (ao)
+  Zr91: 0.111609811 (ao)
+  Zr92: 0.170597884 (ao)
+  Zr94: 0.172885786 (ao)
+  Zr96: 0.0278527157 (ao)
+  Fe54: 0.000203437298 (ao)
+  Fe56: 0.00319353051 (ao)
+  Fe57: 7.37525466e-05 (ao)
+  Fe58: 9.81511002e-06 (ao)
+  Cr50: 7.73243583e-05 (ao)
+  Cr52: 0.00149112328 (ao)
+  Cr53: 0.00016908141 (ao)
+  Cr54: 4.20879418e-05 (ao)
+
+Material: OECD reference light water
+Temperature: 300.0 K
+  H1: 0.666666667 (ao)
+  O16: 0.333333333 (ao)
+
+3. NUCLEAR DATA FILE VERIFICATION
+
+Cr50
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Cr50']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Cr52
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Cr52']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Cr53
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Cr53']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Cr54
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Cr54']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Fe54
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Fe54']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Fe56
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Fe56']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Fe57
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Fe57']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+Fe58
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Fe58']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+H1
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['H1']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+N14
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['N14']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+O16
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['O16']
+  Nuclide data groups: ['energy', 'kTs', 'reactions']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: NOT FOUND
+
+U234
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['U234']
+  Nuclide data groups: ['energy', 'fission_energy_release', 'kTs', 'reactions', 'total_nu', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+U235
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['U235']
+  Nuclide data groups: ['energy', 'fission_energy_release', 'kTs', 'reactions', 'total_nu', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+U238
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['U238']
+  Nuclide data groups: ['energy', 'fission_energy_release', 'kTs', 'reactions', 'total_nu', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+Zr90
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Zr90']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+Zr91
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Zr91']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+Zr92
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Zr92']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+Zr94
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Zr94']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+Zr96
+  XML path: <LOCAL_DATA_PATH>
+  File exists: True
+  Type: neutron
+  STATUS: AVAILABLE
+  HDF5 top-level groups: ['Zr96']
+  Nuclide data groups: ['energy', 'kTs', 'reactions', 'urr']
+  Available temperatures: ['1200K', '2500K', '250K', '294K', '600K', '900K']
+  URR probability-table data: PRESENT
+
+4. ZR-96 PROBABILITY-TABLE INVESTIGATION
+Zr96 file: <LOCAL_DATA_PATH>
+File exists: True
+Zr96 groups: ['energy', 'kTs', 'reactions', 'urr']
+
+URR group contents:
+
+  Dataset: 1200K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 1200K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -61985.21
+  Maximum: 1000460.1799999999
+  Negative values: 2
+
+  Dataset: 2500K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 2500K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -60286.119999999995
+  Maximum: 1000514.7599999999
+  Negative values: 2
+
+  Dataset: 250K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 250K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -62993.07
+  Maximum: 1000418.1299999999
+  Negative values: 2
+
+  Dataset: 294K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 294K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -62783.119999999995
+  Maximum: 1000412.4299999999
+  Negative values: 2
+
+  Dataset: 600K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 600K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -61441.68
+  Maximum: 1000380.63
+  Negative values: 2
+
+  Dataset: 900K/energy
+  Shape: (22,)
+  Data type: float64
+  Minimum: 96000.01
+  Maximum: 1598279.0
+  Negative values: 0
+
+  Dataset: 900K/table
+  Shape: (22, 6, 20)
+  Data type: float64
+  Minimum: -61633.14
+  Maximum: 1000429.9500000001
+  Negative values: 2
+
+5. AUDIT SUMMARY
+Nuclides required: 19
+Files available: 19
+Files missing: 0
+All material nuclides have existing library files.
+
+AUDIT COMPLETE

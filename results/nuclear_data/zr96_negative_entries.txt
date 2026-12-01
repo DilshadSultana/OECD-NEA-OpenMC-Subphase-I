@@ -1,0 +1,85 @@
+======================================================================
+Zr-96 URR NEGATIVE-ENTRY DIAGNOSTIC
+======================================================================
+File: <LOCAL_DATA_PATH>
+Exists: True
+
+URR metadata:
+
+======================================================================
+TEMPERATURE: 294K
+Table shape: (22, 6, 20)
+Energy range (eV): 96000.01 to 1598279.0
+Total negative entries: 2
+
+Negative entry:
+  Energy index: 15
+  Energy (eV): 1000000.0
+  Column: 5 - Heating number
+  Band: 0
+  Value: -60682.840000000004
+  Full row for this column:
+[ -60682.84  991951.74  998483.64  999359.05  999707.48  999875.79
+  999953.79  999980.12  999995.06 1000020.76 1000029.   1000032.5
+ 1000037.63 1000042.12 1000038.9  1000028.5   999993.21  999945.1
+  999917.59  999827.19]
+
+Negative entry:
+  Energy index: 16
+  Energy (eV): 1100000.0
+  Column: 5 - Heating number
+  Band: 0
+  Value: -62783.119999999995
+  Full row for this column:
+[ -62783.12  978538.83  997627.32  999094.65  999541.15  999797.09
+  999926.03  999973.3  1000000.02 1000013.01 1000031.28 1000040.41
+ 1000051.14 1000056.51 1000059.26 1000051.75 1000020.28  999993.56
+  999973.95  999910.43]
+
+Negative-entry count by column:
+  0 - Cumulative probability: 0
+  1 - Total cross section: 0
+  2 - Elastic cross section: 0
+  3 - Fission cross section: 0
+  4 - Capture cross section: 0
+  5 - Heating number: 2
+
+======================================================================
+TEMPERATURE: 600K
+Table shape: (22, 6, 20)
+Energy range (eV): 96000.01 to 1598279.0
+Total negative entries: 2
+
+Negative entry:
+  Energy index: 15
+  Energy (eV): 1000000.0
+  Column: 5 - Heating number
+  Band: 0
+  Value: -30061.57
+  Full row for this column:
+[ -30061.57  992600.9   998386.59  999314.23  999676.17  999842.17
+  999931.39  999956.67  999981.04 1000001.9  1000022.24 1000028.11
+ 1000039.19 1000049.36 1000058.84 1000059.03 1000045.34 1000011.59
+ 1000005.62  999928.19]
+
+Negative entry:
+  Energy index: 16
+  Energy (eV): 1100000.0
+  Column: 5 - Heating number
+  Band: 0
+  Value: -61441.68
+  Full row for this column:
+[ -61441.68  980158.76  997645.69  999044.9   999513.48  999769.09
+  999897.58  999943.98  999983.47  999998.21 1000023.46 1000035.92
+ 1000049.52 1000061.07 1000076.6  1000080.52 1000068.   1000067.57
+ 1000030.39 1000020.36]
+
+Negative-entry count by column:
+  0 - Cumulative probability: 0
+  1 - Total cross section: 0
+  2 - Elastic cross section: 0
+  3 - Fission cross section: 0
+  4 - Capture cross section: 0
+  5 - Heating number: 2
+
+DIAGNOSTIC COMPLETE

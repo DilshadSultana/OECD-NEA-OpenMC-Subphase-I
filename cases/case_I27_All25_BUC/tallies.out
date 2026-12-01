@@ -1,0 +1,172 @@
+ ==================>     TALLY 1: TOTAL_NEUTRON_FLUX     <==================
+
+ Total Material
+   Flux                                 35.3766 +/- 0.0159944
+ =================>     TALLY 2: REACTION_RATES_AG109     <=================
+
+ Ag109
+   Absorption Rate                      0.00195503 +/- 1.04307e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.000421056 +/- 1.08716e-06
+ =================>     TALLY 3: REACTION_RATES_AM241     <=================
+
+ Am241
+   Absorption Rate                      0.00417517 +/- 5.40918e-06
+   Nu-Fission Rate                      0.000119234 +/- 1.15304e-07
+   Scattering Rate                      0.000321963 +/- 1.54199e-07
+ =================>     TALLY 4: REACTION_RATES_AM243     <=================
+
+ Am243
+   Absorption Rate                      0.00232492 +/- 7.95721e-06
+   Nu-Fission Rate                      6.41837e-05 +/- 7.33088e-08
+   Scattering Rate                      0.000418411 +/- 2.87211e-07
+ =================>     TALLY 5: REACTION_RATES_CS133     <=================
+
+ Cs133
+   Absorption Rate                      0.00747354 +/- 3.59013e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00427666 +/- 5.64517e-06
+ =================>     TALLY 6: REACTION_RATES_EU153     <=================
+
+ Eu153
+   Absorption Rate                      0.0038993 +/- 5.52241e-06
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.000559007 +/- 3.43647e-07
+ =================>     TALLY 7: REACTION_RATES_GD155     <=================
+
+ Gd155
+   Absorption Rate                      0.0047814 +/- 7.64172e-06
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      1.55373e-05 +/- 1.16426e-08
+ =================>     TALLY 8: REACTION_RATES_MO95     <==================
+
+ Mo95
+   Absorption Rate                      0.00241531 +/- 1.53695e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00652292 +/- 2.45271e-05
+ =================>     TALLY 9: REACTION_RATES_ND143     <=================
+
+ Nd143
+   Absorption Rate                      0.0143517 +/- 1.89776e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.0139942 +/- 2.73455e-05
+ ================>     TALLY 10: REACTION_RATES_ND145     <=================
+
+ Nd145
+   Absorption Rate                      0.00347615 +/- 1.04322e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00793888 +/- 2.85195e-05
+ ================>     TALLY 11: REACTION_RATES_NP237     <=================
+
+ Np237
+   Absorption Rate                      0.00684823 +/- 1.00639e-05
+   Nu-Fission Rate                      0.000279717 +/- 2.99641e-07
+   Scattering Rate                      0.0018732 +/- 9.26394e-07
+ =================>     TALLY 12: REACTION_RATES_O16     <==================
+
+ O16
+   Absorption Rate                      0.00463235 +/- 1.94692e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      4.07706 +/- 0.00180371
+ ================>     TALLY 13: REACTION_RATES_PU238     <=================
+
+ Pu238
+   Absorption Rate                      0.00251233 +/- 3.48953e-06
+   Nu-Fission Rate                      0.000553774 +/- 6.09781e-07
+   Scattering Rate                      0.00175121 +/- 1.58025e-06
+ ================>     TALLY 14: REACTION_RATES_PU239     <=================
+
+ Pu239
+   Absorption Rate                      0.261308 +/- 0.000326499
+   Nu-Fission Rate                      0.501945 +/- 0.000619012
+   Scattering Rate                      0.0148886 +/- 8.0255e-06
+ ================>     TALLY 15: REACTION_RATES_PU240     <=================
+
+ Pu240
+   Absorption Rate                      0.0678858 +/- 0.000213732
+   Nu-Fission Rate                      0.00117208 +/- 1.20009e-06
+   Scattering Rate                      0.0109096 +/- 2.2201e-05
+ ================>     TALLY 16: REACTION_RATES_PU241     <=================
+
+ Pu241
+   Absorption Rate                      0.0713519 +/- 8.46966e-05
+   Nu-Fission Rate                      0.155253 +/- 0.000183973
+   Scattering Rate                      0.00390736 +/- 2.00372e-06
+ ================>     TALLY 17: REACTION_RATES_PU242     <=================
+
+ Pu242
+   Absorption Rate                      0.0044828 +/- 2.97772e-05
+   Nu-Fission Rate                      0.000231909 +/- 2.61949e-07
+   Scattering Rate                      0.00232385 +/- 5.30369e-06
+ ================>     TALLY 18: REACTION_RATES_RH103     <=================
+
+ Rh103
+   Absorption Rate                      0.0126103 +/- 2.64065e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.0022274 +/- 1.37559e-06
+ ================>     TALLY 19: REACTION_RATES_RU101     <=================
+
+ Ru101
+   Absorption Rate                      0.0021708 +/- 7.86456e-06
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00402646 +/- 2.24391e-06
+ ================>     TALLY 20: REACTION_RATES_SM147     <=================
+
+ Sm147
+   Absorption Rate                      0.00153006 +/- 4.78338e-06
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00150835 +/- 4.42876e-06
+ ================>     TALLY 21: REACTION_RATES_SM149     <=================
+
+ Sm149
+   Absorption Rate                      0.0151818 +/- 2.28177e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.000147647 +/- 1.67736e-07
+ ================>     TALLY 22: REACTION_RATES_SM150     <=================
+
+ Sm150
+   Absorption Rate                      0.00218438 +/- 3.82547e-06
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00300773 +/- 5.1493e-06
+ ================>     TALLY 23: REACTION_RATES_SM151     <=================
+
+ Sm151
+   Absorption Rate                      0.00920955 +/- 1.39187e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.000144924 +/- 1.37493e-07
+ ================>     TALLY 24: REACTION_RATES_SM152     <=================
+
+ Sm152
+   Absorption Rate                      0.00554305 +/- 2.98023e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00918786 +/- 6.04728e-05
+ =================>     TALLY 25: REACTION_RATES_TC99     <=================
+
+ Tc99
+   Absorption Rate                      0.00522427 +/- 1.93205e-05
+   Nu-Fission Rate                      0 +/- 0
+   Scattering Rate                      0.00436703 +/- 2.27985e-06
+ =================>     TALLY 26: REACTION_RATES_U234     <=================
+
+ U234
+   Absorption Rate                      0.00174288 +/- 1.05166e-05
+   Nu-Fission Rate                      9.37063e-05 +/- 1.0038e-07
+   Scattering Rate                      0.000958955 +/- 1.62307e-06
+ =================>     TALLY 27: REACTION_RATES_U235     <=================
+
+ U235
+   Absorption Rate                      0.152259 +/- 0.00018669
+   Nu-Fission Rate                      0.305079 +/- 0.000383916
+   Scattering Rate                      0.0203281 +/- 9.5886e-06
+ =================>     TALLY 28: REACTION_RATES_U236     <=================
+
+ U236
+   Absorption Rate                      0.00782256 +/- 5.10252e-05
+   Nu-Fission Rate                      0.000886695 +/- 1.77998e-06
+   Scattering Rate                      0.014361 +/- 1.7243e-05
+ =================>     TALLY 29: REACTION_RATES_U238     <=================
+
+ U238
+   Absorption Rate                      0.262179 +/- 0.00034814
+   Nu-Fission Rate                      0.0757165 +/- 0.000127645
+   Scattering Rate                      2.56624 +/- 0.00123374

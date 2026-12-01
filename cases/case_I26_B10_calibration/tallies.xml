@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tallies>
+  <tally id="1" name="total_neutron_flux">
+    <scores>flux</scores>
+  </tally>
+  <tally id="2" name="reaction_rates_B10">
+    <nuclides>B10</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="3" name="reaction_rates_O16">
+    <nuclides>O16</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="4" name="reaction_rates_U234">
+    <nuclides>U234</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="5" name="reaction_rates_U235">
+    <nuclides>U235</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="6" name="reaction_rates_U238">
+    <nuclides>U238</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+</tallies>

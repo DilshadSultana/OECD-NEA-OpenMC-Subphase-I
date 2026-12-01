@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tallies>
+  <tally id="1" name="total_neutron_flux">
+    <scores>flux</scores>
+  </tally>
+  <tally id="2" name="reaction_rates_Ag109">
+    <nuclides>Ag109</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="3" name="reaction_rates_Am241">
+    <nuclides>Am241</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="4" name="reaction_rates_Am243">
+    <nuclides>Am243</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="5" name="reaction_rates_Cs133">
+    <nuclides>Cs133</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="6" name="reaction_rates_Eu153">
+    <nuclides>Eu153</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="7" name="reaction_rates_Gd155">
+    <nuclides>Gd155</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="8" name="reaction_rates_Mo95">
+    <nuclides>Mo95</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="9" name="reaction_rates_Nd143">
+    <nuclides>Nd143</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="10" name="reaction_rates_Nd145">
+    <nuclides>Nd145</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="11" name="reaction_rates_Np237">
+    <nuclides>Np237</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="12" name="reaction_rates_O16">
+    <nuclides>O16</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="13" name="reaction_rates_Pu238">
+    <nuclides>Pu238</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="14" name="reaction_rates_Pu239">
+    <nuclides>Pu239</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="15" name="reaction_rates_Pu240">
+    <nuclides>Pu240</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="16" name="reaction_rates_Pu241">
+    <nuclides>Pu241</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="17" name="reaction_rates_Pu242">
+    <nuclides>Pu242</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="18" name="reaction_rates_Rh103">
+    <nuclides>Rh103</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="19" name="reaction_rates_Ru101">
+    <nuclides>Ru101</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="20" name="reaction_rates_Sm147">
+    <nuclides>Sm147</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="21" name="reaction_rates_Sm149">
+    <nuclides>Sm149</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="22" name="reaction_rates_Sm150">
+    <nuclides>Sm150</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="23" name="reaction_rates_Sm151">
+    <nuclides>Sm151</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="24" name="reaction_rates_Sm152">
+    <nuclides>Sm152</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="25" name="reaction_rates_Tc99">
+    <nuclides>Tc99</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="26" name="reaction_rates_U234">
+    <nuclides>U234</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="27" name="reaction_rates_U235">
+    <nuclides>U235</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="28" name="reaction_rates_U236">
+    <nuclides>U236</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+  <tally id="29" name="reaction_rates_U238">
+    <nuclides>U238</nuclides>
+    <scores>absorption nu-fission scatter</scores>
+  </tally>
+</tallies>

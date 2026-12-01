@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="OECD reference UO2 fuel" depletable="true" temperature="300.0">
+    <density value="0.068302008" units="atom/b-cm"/>
+    <nuclide name="U234" ao="9.018768525809667e-05"/>
+    <nuclide name="U235" ao="0.0026353544393599676"/>
+    <nuclide name="U238" ao="0.3220988759217738"/>
+    <nuclide name="O16" ao="0.6646949530385696"/>
+    <nuclide name="Mo95" ao="0.000775965473811546"/>
+    <nuclide name="Tc99" ao="0.0007613246158151017"/>
+    <nuclide name="Ru101" ao="0.0007466837578186574"/>
+    <nuclide name="Rh103" ao="0.00043922573989332793"/>
+    <nuclide name="Ag109" ao="5.856343198577705e-05"/>
+    <nuclide name="Cs133" ao="0.0008198880478008788"/>
+    <nuclide name="Nd143" ao="0.0005417117458684377"/>
+    <nuclide name="Nd145" ao="0.0004538665978897722"/>
+    <nuclide name="Sm147" ao="7.174020418257688e-05"/>
+    <nuclide name="Sm149" ao="2.606072723367079e-06"/>
+    <nuclide name="Sm150" ao="0.0002049720119502197"/>
+    <nuclide name="Sm151" ao="9.809374857617657e-06"/>
+    <nuclide name="Sm152" ao="7.906063318079902e-05"/>
+    <nuclide name="Eu153" ao="7.027611838293246e-05"/>
+    <nuclide name="Gd155" ao="1.4640857996444262e-06"/>
+    <nuclide name="U236" ao="0.0014640857996444264"/>
+    <nuclide name="Np237" ao="0.00021961286994666397"/>
+    <nuclide name="Pu238" ao="8.198880478008787e-05"/>
+    <nuclide name="Pu239" ao="0.002049720119502197"/>
+    <nuclide name="Pu240" ao="0.0008052471898044345"/>
+    <nuclide name="Pu241" ao="0.0005270708878719935"/>
+    <nuclide name="Pu242" ao="0.0002049720119502197"/>
+    <nuclide name="Am241" ao="4.0994402390043934e-05"/>
+    <nuclide name="Am243" ao="4.97789171879105e-05"/>
+  </material>
+  <material id="2" name="OECD reference air gap" temperature="300.0">
+    <density value="5e-05" units="atom/b-cm"/>
+    <nuclide name="N14" ao="0.8"/>
+    <nuclide name="O16" ao="0.2"/>
+  </material>
+  <material id="3" name="OECD reference Zircaloy-4" temperature="300.0">
+    <density value="0.04269458" units="atom/b-cm"/>
+    <nuclide name="Zr90" ao="0.5117936515595187"/>
+    <nuclide name="Zr91" ao="0.11160981089402916"/>
+    <nuclide name="Zr92" ao="0.17059788385317295"/>
+    <nuclide name="Zr94" ao="0.1728857855025158"/>
+    <nuclide name="Zr96" ao="0.027852715731130274"/>
+    <nuclide name="Fe54" ao="0.00020343729813011394"/>
+    <nuclide name="Fe56" ao="0.0031935305137092344"/>
+    <nuclide name="Fe57" ao="7.375254657616961e-05"/>
+    <nuclide name="Fe58" ao="9.815110020990955e-06"/>
+    <nuclide name="Cr50" ao="7.73243582674897e-05"/>
+    <nuclide name="Cr52" ao="0.0014911232807536695"/>
+    <nuclide name="Cr53" ao="0.00016908141033358332"/>
+    <nuclide name="Cr54" ao="4.208794184179819e-05"/>
+  </material>
+  <material id="4" name="OECD reference light water" temperature="300.0">
+    <density value="0.09996000000000001" units="atom/b-cm"/>
+    <nuclide name="H1" ao="0.6666666666666666"/>
+    <nuclide name="O16" ao="0.3333333333333333"/>
+    <sab name="c_H_in_H2O"/>
+  </material>
+</materials>

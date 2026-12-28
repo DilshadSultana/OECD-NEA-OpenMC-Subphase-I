@@ -1,4 +1,4 @@
-HISTORICAL LOG NOTICE: The printed +212.229 pcm sign is inconsistent with the stated convention Δρ=(1/k0−1/ki)×1e5. The correct statepoint-derived result is −212.053970 pcm (using full-precision k0); see results/case_results.csv and docs/ERRATA.md. The simulation output below is preserved as an original record.
+HISTORICAL LOG NOTICE: The printed +212.229 pcm sign is inconsistent with the stated convention Δρ=(1/k0−1/ki)×1e5. The correct statepoint-derived result is −212.053970 pcm (using full-precision k0); see results/case_results.csv and docs/LIMITATIONS.md. The simulation output below is preserved as an original record.
 
 <LOCAL_HOME_PATH>:72: IDWarning: Another Material instance already exists with id=1.
   warn(msg, IDWarning)

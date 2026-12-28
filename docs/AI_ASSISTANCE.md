@@ -1,5 +1,5 @@
-# AI-tool use and authorship transparency
+# Use of AI tools
 
-AI tools were used as assistance during aspects of this project workflow, including documentation editing, troubleshooting, code review and analysis of the repository. The repository's scripts, input files, stored calculation outputs and audit materials are included so that the work can be inspected directly.
+AI tools assisted this project, including with code, troubleshooting, analysis and documentation. The benchmark comparison, its script and the current README were prepared with Claude (Anthropic). I did not keep a detailed record separating my own work from AI-assisted work in the earlier stages.
 
-AI assistance is not a substitute for verifying model assumptions, interpreting the calculations or understanding the code. The documented limitations remain in place; no independent benchmark validation or simulation rerun is implied by this assistance.
+The inputs, statepoints and scripts are included so that the results can be checked directly.

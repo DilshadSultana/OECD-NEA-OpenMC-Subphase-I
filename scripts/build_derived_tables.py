@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuild the derived Sub-phase I tables from the two primary CSV files.
 
-NEW SCRIPT (added during repository packaging; see docs/MODIFICATIONS.md).
+NEW SCRIPT (added during repository packaging).
 The generating code for the four derived tables below was not present in the
 supplied archive. This script reconstructs them from
 

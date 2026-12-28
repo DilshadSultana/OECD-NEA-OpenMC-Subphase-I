@@ -4,7 +4,7 @@
 Reads the 28 case folders (I.0-I.27) under ``cases/`` and writes
 ``case_results.csv`` and ``reaction_tallies_all_cases.csv`` to ``results/``.
 
-Repository-packaging change (see docs/MODIFICATIONS.md): the original script
+Repository-packaging change: the original script
 read and wrote in the current directory (``--case-root .``). The numerical
 logic below (statepoint reading, reactivity and uncertainty formulas) is
 unchanged; only the default input/output locations and the output-directory

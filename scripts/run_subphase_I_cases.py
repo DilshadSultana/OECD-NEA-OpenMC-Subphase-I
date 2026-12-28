@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# Packaging change (docs/MODIFICATIONS.md): case/CSV locations are now repo-relative via
+# Packaging change: case/CSV locations are now repo-relative via
 # --cases-dir / --results-csv; simulation logic is unchanged. Requires OpenMC + OPENMC_CROSS_SECTIONS.
 import argparse
 import csv

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent integrity checks for the Sub-phase I archive (NEW; see docs/MODIFICATIONS.md).
+"""Independent integrity checks for the Sub-phase I archive (NEW).
 
 Does NOT run OpenMC. It only re-reads existing outputs and checks:
   1. all 28 case folders and statepoints exist; run settings are uniform

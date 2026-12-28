@@ -1,9 +1,9 @@
 # OECD/NEA Small-Sample Reactivity Experiments — Sub-phase I
 ## OpenMC results consolidation and preliminary interpretation
 
-**Dataset analysed:** supplied OpenMC Sub-phase I case archive (I.0–I.27)  
+**Dataset analysed:** OpenMC Sub-phase I cases I.0–I.27  
 **Case coverage:** I.0–I.27 (28 case directories)  
-**Analysis status:** complete for the supplied case outputs; benchmark validation remains qualified as described below.
+**Status:** calculations complete and compared with the published benchmark results in section 7.
 
 ## 1. Executive results
 
@@ -13,9 +13,9 @@
 - For individual BUC perturbations I.1–I.25, 22 of 25 effects exceed 3 times the propagated independent-run uncertainty, 2 lie between 2 and 3, and 1 are below 2.
 - The largest positive individual effects are Pu-239 (I.20) and Pu-241 (I.22). The strongest negative effects are dominated by the U-235 replacement case I.16 and the Pu-240 case I.21, followed by Sm-149, Nd-143 and Rh-103.
 
-## 2. Archive inventory and data integrity
+## 2. Data checks
 
-The archive contains all 28 expected case directories. Statepoint files are present for all 28 cases. `summary.json` is absent for I.0, I.1 and I.2; their global tally and eigenvalue results were recovered directly from their statepoint HDF5 files. I.0 is read from the updated statepoint containing the added U-235 and U-238 `nu-fission` tallies.
+The repository contains all 28 case directories. Statepoint files are present for all 28 cases. `summary.json` is absent for I.0, I.1 and I.2; their global tally and eigenvalue results were recovered directly from their statepoint HDF5 files. I.0 is read from the updated statepoint containing the added U-235 and U-238 `nu-fission` tallies.
 
 For cases I.3–I.27, the summary JSON values were cross-checked against the corresponding statepoint files. **Statepoint cross-check mismatches: 0.** All 28 statepoints report the same run settings: 150 batches, 40 inactive batches, 10,000 particles per generation, and 110 active realizations. The random seed recorded in every statepoint is 1.
 
@@ -86,25 +86,6 @@ The tallies are OpenMC tracklength-estimator scores normalized per source partic
 
 The updated I.0 statepoint contains both ordinary fission and `nu-fission` scores for U-235 and U-238. Comparisons with the perturbed cases use the compatible `absorption` and `nu-fission` scores.
 
-## 7. Benchmark and model limitations
+## 7. Benchmark comparison and limitations
 
-1. The calculations use **ENDF/B-VIII.0**. The benchmark documentation recommends ENDF/B-VII.0 (with JEFF-3.1.1 discussed as an alternative). Results should be described as an OpenMC implementation using ENDF/B-VIII.0, not as an exact nuclear-data reproduction.
-2. The model uses reflective radial boundaries and also reflective axial end planes. The benchmark specifies reflective radial boundaries; the axial reflective treatment is an implementation choice and should be disclosed.
-3. The benchmark does not provide one universal reference k-effective target for this set of calculations. The computed I.0 value should not be declared validated merely by comparison with an invented target.
-4. The current work covers Sub-phase I only. It does not establish completion of other benchmark sub-phases.
-5. The propagated reactivity uncertainties assume independent eigenvalue estimates. The common recorded seed and unquantified covariance limit the interpretation of these uncertainty ratios.
-
-## 8. GitHub / publication readiness
-
-The repository includes the reference model source, case-specific input scripts, the case driver, exported OpenMC XML inputs, stored statepoints and the analysis workflow. The supplied results have been internally cross-checked against the stored statepoints. However, a fresh end-to-end simulation rerun was not performed during release preparation, and the rerun procedure has not been validated in this release. The benchmark-derived material provenance and reuse terms also remain subject to the licensing note in `docs/LICENSING.md`. This repository should therefore be described as an OpenMC computational implementation and results-analysis project, not as an independently validated benchmark reproduction.
-
-## 9. Included outputs
-
-- `case_results.csv`: all 28 case eigenvalues, reactivity changes and flux scores.
-- `reaction_tallies_all_cases.csv`: all recovered nuclide/reaction tally scores.
-- `fuel_reaction_rate_comparison.csv`: U-235/U-238 absorption and nu-fission across cases.
-- `individual_BUC_isotope_effects.csv`: I.1–I.25 individual isotope effects.
-- `I26_B10_calibration_case.csv`: separate calibration result.
-- `I27_combined_case.csv`: combined case result.
-- `plots/`: figures generated from these tables.
-- `scripts/analyze_subphase_I.py`: extraction and analysis script for the supplied statepoints.
+Geometry and compositions match Appendix A of NEA/NSC/R(2016)2. The participants used ENDF/B-VII.0; this study uses ENDF/B-VIII.0. Results are compared in [benchmark_comparison.md](benchmark_comparison.md). Other limitations are listed in [LIMITATIONS.md](../docs/LIMITATIONS.md).

@@ -1,6 +1,6 @@
 # Limitations
 
-- The benchmark asked participants to use ENDF/B-VII.0. This study uses ENDF/B-VIII.0, and the effect of the library has not been separated from other causes of difference.
+- This study uses ENDF/B-VIII.0, and the effect of the library has not been separated from other causes of difference.
 - The cladding follows the specification composition (Zr, Fe, Cr only).
 - The specification is an axially infinite cell, modelled here with reflective axial planes.
 - Cases I.0–I.2 use fuel-filtered tallies and I.3–I.27 use whole-geometry tallies. O-16 scores cannot be compared between the two groups.
